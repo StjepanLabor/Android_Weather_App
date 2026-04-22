@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Weather</string>
+    <string name="please_wait">Please wait</string>
+    <string name="no_internet">No internet</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="application_made_by_stjepan_labor">Application made by Stjepan Labor</string>
+    <string name="items">Items</string>
+    <string name="about">About</string>
+    <string name="exit">Exit</string>
+    <string name="really_exit_app">Really exit app</string>
+    <string name="cancel">Cancel</string>
+    <string name="date">date</string>
+    <string name="name">Name</string>
+    <string name="city">City</string>
+    <string name="favorites">Favorites</string>
+
+</resources>
